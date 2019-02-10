@@ -1,4 +1,4 @@
-The diary of the project ~!
+The diary of the building FLIVA ~!
 
 |#| DATE | DESCRIPTION | PHOTOS |
 |--|--|--|--|
