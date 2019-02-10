@@ -1,1 +1,2 @@
-# the wiki of the fliva project
+Welcome to the FLIVA-Forgetting Lives In Vehicles Alert wiki!
+![]
